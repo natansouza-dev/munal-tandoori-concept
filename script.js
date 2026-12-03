@@ -29,70 +29,51 @@
   }), { threshold: 0.12 });
   document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
 
-  // Menu search: filters dishes as you type
+  // Menu: one section at a time (tabs), plus a search across every dish
   const q = document.getElementById("m-q");
+  const tabs = [...document.querySelectorAll(".chip")];
   const sections = [...document.querySelectorAll(".m-sec")];
   const empty = document.getElementById("m-empty");
+  let current = sections[0].id;
+  const show = (id, focusTab) => {
+    current = id;
+    tabs.forEach((t) => {
+      const on = t.getAttribute("aria-controls") === id;
+      t.setAttribute("aria-selected", String(on));
+      t.tabIndex = on ? 0 : -1;
+      if (on) { t.scrollIntoView({ block: "nearest", inline: "center", behavior: "smooth" }); if (focusTab) t.focus(); }
+    });
+    sections.forEach((s) => { s.hidden = s.id !== id; s.querySelectorAll(".dish").forEach((d) => d.classList.remove("hide")); });
+    empty.hidden = true;
+  };
+  tabs.forEach((t, i) => {
+    t.addEventListener("click", () => { q.value = ""; show(t.getAttribute("aria-controls")); });
+    t.addEventListener("keydown", (e) => {
+      const step = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0;
+      if (!step) return;
+      e.preventDefault();
+      const next = tabs[(i + step + tabs.length) % tabs.length];
+      show(next.getAttribute("aria-controls"), true);
+    });
+  });
+  show(current);
   q.addEventListener("input", () => {
     const term = q.value.trim().toLowerCase();
+    if (!term) { show(current); return; }
+    tabs.forEach((t) => t.setAttribute("aria-selected", "false"));
     let shown = 0;
     sections.forEach((sec) => {
       let n = 0;
       sec.querySelectorAll(".dish").forEach((d) => {
-        const hit = !term || d.dataset.name.includes(term);
+        const hit = d.dataset.name.includes(term);
         d.classList.toggle("hide", !hit);
         if (hit) n++;
       });
-      sec.classList.toggle("hide", n === 0);
-      if (term) openSec(sec, n > 0);
+      sec.hidden = n === 0;
       shown += n;
     });
     empty.hidden = shown > 0;
   });
-
-  // On phones, menu sections open one at a time so the page stays short
-  const phone = window.matchMedia("(max-width: 640px)");
-  const setupAccordion = () => {
-    sections.forEach((sec, i) => {
-      const h = sec.querySelector("h3");
-      if (phone.matches && !h.querySelector(".m-toggle")) {
-        const n = sec.querySelectorAll(".dish").length;
-        h.innerHTML = `<button type="button" class="m-toggle" aria-expanded="${i === 0}"><span>${h.textContent}</span><span class="m-count">${n} dishes</span></button>`;
-        sec.classList.toggle("closed", i !== 0);
-        h.querySelector("button").addEventListener("click", (e) => {
-          const open = sec.classList.contains("closed");
-          sec.classList.toggle("closed", !open);
-          e.currentTarget.setAttribute("aria-expanded", String(open));
-        });
-      } else if (!phone.matches && h.querySelector(".m-toggle")) {
-        h.textContent = h.querySelector(".m-toggle span").textContent;
-        sec.classList.remove("closed");
-      }
-    });
-  };
-  const openSec = (sec, open) => {
-    if (!phone.matches) return;
-    sec.classList.toggle("closed", !open);
-    const b = sec.querySelector(".m-toggle"); if (b) b.setAttribute("aria-expanded", String(open));
-  };
-  setupAccordion();
-  phone.addEventListener("change", setupAccordion);
-
-  // Highlight the menu section chip currently on screen
-  const chips = [...document.querySelectorAll(".chip")];
-  const chipFor = (id) => chips.find((c) => c.getAttribute("href") === "#" + id);
-  const so = new IntersectionObserver((entries) => entries.forEach((en) => {
-    if (!en.isIntersecting) return;
-    chips.forEach((c) => c.classList.remove("on"));
-    const c = chipFor(en.target.id);
-    if (c) { c.classList.add("on"); c.scrollIntoView({ block: "nearest", inline: "center", behavior: "smooth" }); }
-  }), { rootMargin: "-40% 0px -55% 0px" });
-  sections.forEach((s) => so.observe(s));
-  chips.forEach((c) => c.addEventListener("click", () => {
-    if (q.value) { q.value = ""; q.dispatchEvent(new Event("input")); }
-    const sec = document.querySelector(c.getAttribute("href"));
-    if (sec) openSec(sec, true);
-  }));
 
   // Booking / event request: builds an email to the restaurant
   const form = document.getElementById("ev-form");
