@@ -1,183 +1,306 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="robots" content="noindex, nofollow">
-  <title>Munal Tandoori | Nepalese &amp; Indian Restaurant in Putney since 1990</title>
-  <meta name="description" content="Family-run Nepalese and Indian restaurant at 393 Upper Richmond Road, Putney, since 1990. Dine in, takeaway and delivery.">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Munal Tandoori | Your new website">
-  <meta property="og:description" content="Finest Nepalese cuisine in Putney, family-run since 1990. Tap to see it.">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Munal Tandoori | Best Nepalese cuisine in Putney since 1990</title>
+  <meta name="description" content="Family-run Nepalese and Indian restaurant at 393 Upper Richmond Road, Putney, since 1990. Full menu, online ordering, table and event bookings.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#092a65">
+  <meta property="og:title" content="Munal Tandoori, Putney">
+  <meta property="og:description" content="Best Nepalese cuisine. Established 1990.">
   <meta property="og:image" content="https://natansouza-dev.github.io/munal-tandoori-concept/img/og-image.jpg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="theme-color" content="#1b1420">
+  <meta property="og:type" content="website">
   <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500;1,700&family=Mulish:wght@400;600;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Pinyon+Script&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <header class="nav" id="top">
-    <a href="#top" class="logo">
-      <span class="logo-script">Munal Tandoori</span>
-      <span class="logo-sub">Finest Nepalese cuisine</span>
-    </a>
-    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><span class="bar"></span><span class="bar"></span><span class="bar"></span></button>
-    <ul class="nav-links" id="nav-links">
-      <li><a href="#story">Our story</a></li>
-      <li><a href="#momo">Momo</a></li>
-      <li><a href="#menu">Specials</a></li>
-      <li><a href="#visit">Visit</a></li>
-      <li><a href="tel:+442088763083" class="btn btn-small">Book a table</a></li>
-    </ul>
+
+  <aside class="topbar" aria-label="Quick contact">
+    <div class="wrap topbar-in">
+      <span>393 Upper Richmond Road, Putney SW15 5QL</span>
+      <a href="tel:+442088763083">020 8876 3083</a>
+    </div>
+  </aside>
+
+  <header class="site-header">
+    <div class="wrap header-in">
+      <a href="#top" class="brand"><img src="img/logo.png" alt="Munal Tandoori, best Nepalese cuisine, established 1990" width="800" height="189"></a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><span class="bar"></span><span class="bar"></span><span class="bar"></span></button>
+      <nav id="nav" class="nav" aria-label="Main">
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#events">Events</a></li>
+          <li><a href="#vacancies">Vacancy</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+          <li class="nav-cta"><a class="btn btn-ghost" href="#events">Book a Table</a></li>
+          <li class="nav-cta"><a class="btn" href="https://webshop.acepos.uk/en/id/EXyQvb4J" target="_blank" rel="noopener">Order Online</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
 
   <main id="main">
-    <section class="hero">
-      <svg class="sky" viewBox="0 0 1440 760" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-        <defs>
-          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b1420"/><stop offset=".55" stop-color="#4a1d2a"/><stop offset="1" stop-color="#b5532f"/></linearGradient>
-          <linearGradient id="m1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3e6d3"/><stop offset=".28" stop-color="#8d5a63"/><stop offset="1" stop-color="#3a1a26"/></linearGradient>
-          <linearGradient id="m2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5e2733"/><stop offset="1" stop-color="#2a1119"/></linearGradient>
-        </defs>
-        <rect width="1440" height="760" fill="url(#sky)"/>
-        <g class="stars" fill="#fff"></g>
-        <circle class="moon" cx="1120" cy="150" r="46" fill="#f6dfb3"/>
-        <path class="ridge r1" d="M0 520 L120 420 L210 470 L330 300 L420 380 L520 250 L610 350 L700 280 L820 410 L930 230 L1040 360 L1150 290 L1260 400 L1360 330 L1440 380 L1440 760 L0 760Z" fill="url(#m1)"/>
-        <path class="snow" d="M330 300 L362 338 L340 334 L322 352 L300 330Z M520 250 L556 292 L532 286 L514 304 L492 280Z M930 230 L968 276 L944 270 L926 290 L900 262Z M1150 290 L1180 324 L1160 320 L1144 336 L1124 316Z" fill="#fbf3e6" opacity=".9"/>
-        <path class="ridge r2" d="M0 600 L160 500 L280 560 L400 470 L540 560 L660 490 L780 570 L900 480 L1040 570 L1180 500 L1300 560 L1440 500 L1440 760 L0 760Z" fill="url(#m2)"/>
-        <path class="ridge r3" d="M0 690 L200 620 L380 670 L560 610 L760 680 L960 620 L1160 680 L1340 630 L1440 660 L1440 760 L0 760Z" fill="#1b1420"/>
-      </svg>
-      <div class="flags" aria-hidden="true"><svg viewBox="0 0 1440 120" preserveAspectRatio="none"><path class="rope" d="M0 20 Q720 120 1440 20"/></svg><div class="flag-row"></div></div>
-      <div class="hero-inner">
-        <p class="kicker">Putney · family-run since 1990</p>
-        <h1>Finest <em>Nepalese</em> cuisine,<br>cooked like home.</h1>
-        <p class="lead">Momo, tandoori and curries from Nepal and India, from a family-run kitchen that has been part of Putney for over three decades. Eat in, collect or have it delivered.</p>
-        <div class="hero-cta">
-          <a href="tel:+442088763083" class="btn">Book a table</a>
-          <a href="tel:+442088763083" class="btn btn-light">Order takeaway</a>
+    <section class="hero" id="top">
+      <div class="wrap hero-in">
+        <div class="hero-copy">
+          <p class="script">Say hello to</p>
+          <h1>Munal Tandoori</h1>
+          <p class="rule"><span>Best Nepalese cuisine · Established 1990</span></p>
+          <p class="lede">Welcome to our family run tandoori restaurant. We specialise in Indian and Nepalese food.</p>
+          <div class="hero-cta">
+            <a class="btn" href="https://webshop.acepos.uk/en/id/EXyQvb4J" target="_blank" rel="noopener">Order Online</a>
+            <a class="btn btn-ghost" href="#events">Book a Table</a>
+          </div>
+          <ul class="facts">
+            <li><b>4.5</b><span>520 Google reviews</span></li>
+            <li><b id="years">36</b><span>years in Putney</span></li>
+            <li><b>£20–30</b><span>per person</span></li>
+          </ul>
         </div>
-        <ul class="proof">
-          <li><b>4.5</b><span class="stars-txt" aria-hidden="true">★★★★★</span><small>520 Google reviews</small></li>
-          <li><b data-count="1990">1990</b><small>serving Putney since</small></li>
-          <li><b>£20–30</b><small>per person</small></li>
-        </ul>
+        <figure class="hero-photo">
+          <img src="img/curry-table.jpg" srcset="img/curry-table-640.jpg 640w, img/curry-table.jpg 1280w" sizes="(max-width: 900px) 92vw, 46vw" width="1280" height="960" alt="Butter chicken, lamb curry, pilau rice, garlic naan and poppadoms on a white tablecloth" fetchpriority="high">
+          <figcaption class="seal" aria-hidden="true">
+            <svg viewBox="0 0 120 120"><defs><path id="ring" d="M60 60m-44 0a44 44 0 1 1 88 0a44 44 0 1 1-88 0"/></defs><text><textPath href="#ring">· FAMILY RUN · SINCE 1990 · PUTNEY · LONDON </textPath></text></svg>
+            <img src="img/bird-light.png" alt="" width="120" height="189">
+          </figcaption>
+        </figure>
       </div>
     </section>
 
-    <section class="story container" id="story">
-      <div class="story-text reveal">
-        <p class="eyebrow">Our story</p>
-        <h2>One street. One family. <em><span id="years">36</span> years.</em></h2>
-        <p>Munal Tandoori opened on Upper Richmond Road in 1990. It is still a family-run restaurant today, and it has become part of the neighbourhood: a place for birthdays, Friday takeaways and long dinners with friends.</p>
-        <p>Our name comes from the <b>danfe</b>, or Himalayan monal, the colourful national bird of Nepal. Like the bird, our food is bright, generous and proudly Nepalese.</p>
-      </div>
-      <div class="monal reveal" aria-hidden="true">
-        <svg viewBox="0 0 300 300">
-          <defs>
-            <linearGradient id="iri" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2bb3a3"/><stop offset=".35" stop-color="#2f5fd0"/><stop offset=".7" stop-color="#8b3bb8"/><stop offset="1" stop-color="#d9452f"/></linearGradient>
-            <linearGradient id="tail" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0832a"/><stop offset="1" stop-color="#b5532f"/></linearGradient>
-          </defs>
-          <circle cx="150" cy="150" r="140" fill="#f4ead8"/>
-          <path class="bird-tail" d="M110 190 Q60 230 70 270 Q120 250 150 205Z" fill="url(#tail)"/>
-          <ellipse cx="150" cy="175" rx="62" ry="54" fill="#1b1420"/>
-          <path d="M110 150 Q150 100 200 140 Q205 190 160 205 Q115 200 110 150Z" fill="url(#iri)"/>
-          <circle cx="190" cy="110" r="30" fill="url(#iri)"/>
-          <path d="M214 112 L236 120 L214 126Z" fill="#d6a23b"/>
-          <circle cx="198" cy="106" r="5" fill="#1b1420"/><circle cx="199.5" cy="104.5" r="1.6" fill="#fff"/>
-          <g class="crest" stroke="#2bb3a3" stroke-width="3" stroke-linecap="round"><path d="M182 82 L174 56"/><path d="M188 80 L186 52"/><path d="M194 82 L198 56"/></g>
-          <g fill="#2bb3a3"><circle cx="174" cy="54" r="5"/><circle cx="186" cy="50" r="5"/><circle cx="198" cy="54" r="5"/></g>
-          <path d="M140 228 L134 262 M162 228 L166 262" stroke="#6b4a3a" stroke-width="6" stroke-linecap="round"/>
-        </svg>
-        <p class="monal-cap">The danfe, Nepal's national bird</p>
+    <ul class="services wrap" aria-label="Services">
+      <li>Dine in</li><li>Takeaway</li><li>Online ordering</li><li>Kerbside pickup</li><li>No-contact delivery</li><li>Private events</li>
+    </ul>
+
+    <section class="about" id="about">
+      <div class="wrap about-in">
+        <div class="about-copy reveal">
+          <p class="script">About us</p>
+          <h2>Welcome to our family run tandoori restaurant</h2>
+          <p>Munal Tandoori has been part of Putney since 1990. Over the years we have grown steadily and developed an enviable reputation within the local community, for our food and our service.</p>
+          <p>We specialise in Indian and Nepalese food, with a wide range of dishes to enjoy in the restaurant or to take home. Our menu has won numerous awards for best authentic cuisine.</p>
+          <p class="sign">Khem B. Ranamagar &amp; Bijaya Thapa<small>Owners &amp; Managing Directors</small></p>
+        </div>
+        <aside class="about-card reveal" aria-label="The Himalayan monal">
+          <img src="img/bird.png" alt="" width="120" height="189" class="about-bird">
+          <h3>Why Munal?</h3>
+          <p>The munal, or danphe, is the Himalayan monal: the national bird of Nepal, and the bird on our sign since day one.</p>
+        </aside>
       </div>
     </section>
 
-    <section class="momo" id="momo">
-      <div class="container momo-grid">
-        <div class="momo-art reveal" aria-hidden="true">
-          <svg viewBox="0 0 360 300">
-            <ellipse cx="180" cy="250" rx="160" ry="30" fill="#2a1119" opacity=".35"/>
-            <ellipse cx="180" cy="236" rx="150" ry="34" fill="#f4ead8"/>
-            <ellipse cx="180" cy="230" rx="128" ry="24" fill="#e9dcc4"/>
-            <g class="dumplings">
-              <g transform="translate(110 168)"><path d="M0 50 Q-46 50 -40 18 Q-30 -22 0 -26 Q30 -22 40 18 Q46 50 0 50Z" fill="#fbf3e6"/><path d="M-20 -6 Q0 6 20 -6 M-28 10 Q0 22 28 10 M0 -26 L0 -10" stroke="#d9c4a2" stroke-width="3" fill="none" stroke-linecap="round"/></g>
-              <g transform="translate(250 168)"><path d="M0 50 Q-46 50 -40 18 Q-30 -22 0 -26 Q30 -22 40 18 Q46 50 0 50Z" fill="#fbf3e6"/><path d="M-20 -6 Q0 6 20 -6 M-28 10 Q0 22 28 10 M0 -26 L0 -10" stroke="#d9c4a2" stroke-width="3" fill="none" stroke-linecap="round"/></g>
-              <g transform="translate(180 150) scale(1.12)"><path d="M0 50 Q-46 50 -40 18 Q-30 -22 0 -26 Q30 -22 40 18 Q46 50 0 50Z" fill="#fffaf1"/><path d="M-20 -6 Q0 6 20 -6 M-28 10 Q0 22 28 10 M0 -26 L0 -10" stroke="#d9c4a2" stroke-width="3" fill="none" stroke-linecap="round"/></g>
-            </g>
-            <ellipse cx="292" cy="226" rx="26" ry="9" fill="#c0392b"/>
-            <g class="momo-steam"><path d="M150 90 q-14 -20 0 -40"/><path d="M182 80 q-14 -20 0 -40"/><path d="M214 90 q-14 -20 0 -40"/></g>
-          </svg>
+    <section class="specials" id="specials">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <p class="script">Daily specials</p>
+          <h2>Treat your tastebuds</h2>
+          <p>A taste of the Nepalese delicacies our regulars come back for.</p>
         </div>
-        <div class="reveal">
-          <p class="eyebrow light">The one everyone orders</p>
-          <h2>Have you tried our <em>MO:MO?</em></h2>
-          <p class="momo-text">Nepal's favourite dumplings, steamed and served with a bright, spicy dipping sauce. If it's your first time here, start with these.</p>
-          <p class="price-tag"><span>MO:MO</span><b>£6.95</b></p>
+        <ol class="sp-list reveal">
+          <li><span class="sp-n">01</span><h3>MO:MO</h3><p>Steamed Nepalese dumplings with tomato chutney</p><b>£6.95</b></li>
+          <li><span class="sp-n">02</span><h3>Aloo Gobi</h3><p>Potato and cauliflower</p><b>£6.50</b></li>
+          <li><span class="sp-n">03</span><h3>Squid</h3><p>Munal's special fried squid, Nepalese style</p><b>£5.95</b></li>
+          <li><span class="sp-n">04</span><h3>Onion Bhajee</h3><p>Sliced onion in a lightly spiced batter</p><b>£4.80</b></li>
+          <li><span class="sp-n">05</span><h3>Egg Fried Rice</h3><p>Basmati with egg and green peas</p><b>£5.50</b></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="menu" id="menu">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <p class="script">Award winning menu</p>
+          <h2>The full menu</h2>
+          <p>Every dish from our menu, with prices. Tap a section or search for a dish.</p>
+        </div>
+        <div class="m-tools">
+          <label class="m-search"><span class="sr">Search the menu</span><input type="search" id="m-q" placeholder="Search: korma, naan, momo…" autocomplete="off"></label>
+          <nav class="chips" aria-label="Menu sections"><a href="#m-starters" class="chip">Starters</a><a href="#m-tandoori" class="chip">Tandoori</a><a href="#m-specials" class="chip">Munal&#x27;s Specials</a><a href="#m-chicken" class="chip">Chicken</a><a href="#m-lamb" class="chip">Lamb</a><a href="#m-seafood" class="chip">Seafood</a><a href="#m-karahi" class="chip">Karahi</a><a href="#m-vegetable" class="chip">Vegetable</a><a href="#m-sides" class="chip">Sides</a><a href="#m-biryani" class="chip">Biryani</a><a href="#m-rice" class="chip">Rice</a><a href="#m-breads" class="chip">Breads</a><a href="#m-sauces" class="chip">Sauces</a></nav>
+        </div>
+        <p class="legend"><span><span class="chili">●</span> Hot</span><span><span class="chili">●●</span> Very hot</span><span><span class="nut">N</span> Contains cashew nuts</span></p>
+        <div class="m-grid" id="m-grid">
+        <section class="m-sec" id="m-starters" aria-labelledby="h-starters">
+          <h3 id="h-starters">Starters</h3>
+          <ul><li class="dish" data-name="papadum plain or spicy"><div class="d-top"><h4>Papadum</h4><span class="lead" aria-hidden="true"></span><b>£0.70</b></div><p class="d-desc">Plain or spicy</p></li><li class="dish" data-name="onion bhajee sliced onion in a lightly spiced batter, deep fried"><div class="d-top"><h4>Onion Bhajee</h4><span class="lead" aria-hidden="true"></span><b>£4.80</b></div><p class="d-desc">Sliced onion in a lightly spiced batter, deep fried</p></li><li class="dish" data-name="daal soup lentil soup"><div class="d-top"><h4>Daal Soup</h4><span class="lead" aria-hidden="true"></span><b>£4.95</b></div><p class="d-desc">Lentil soup</p></li><li class="dish" data-name="vegetable samosa pastry triangle with a vegetable filling"><div class="d-top"><h4>Vegetable Samosa</h4><span class="lead" aria-hidden="true"></span><b>£3.95</b></div><p class="d-desc">Pastry triangle with a vegetable filling</p></li><li class="dish" data-name="lamb samosa pastry triangle filled with minced lamb"><div class="d-top"><h4>Lamb Samosa</h4><span class="lead" aria-hidden="true"></span><b>£4.95</b></div><p class="d-desc">Pastry triangle filled with minced lamb</p></li><li class="dish" data-name="chicken pakoda boneless chicken in a spiced batter, served with nepalese tomato chutney"><div class="d-top"><h4>Chicken Pakoda</h4><span class="lead" aria-hidden="true"></span><b>£5.95</b></div><p class="d-desc">Boneless chicken in a spiced batter, served with Nepalese tomato chutney</p></li><li class="dish" data-name="mo:mo (lamb) steamed dumplings filled with minced lamb, served with tomato chutney"><div class="d-top"><h4>Mo:Mo (Lamb)</h4><span class="lead" aria-hidden="true"></span><b>£6.95</b></div><p class="d-desc">Steamed dumplings filled with minced lamb, served with tomato chutney</p></li><li class="dish" data-name="mo:mo (chicken) steamed dumplings filled with minced chicken, served with tomato chutney"><div class="d-top"><h4>Mo:Mo (Chicken)</h4><span class="lead" aria-hidden="true"></span><b>£5.95</b></div><p class="d-desc">Steamed dumplings filled with minced chicken, served with tomato chutney</p></li><li class="dish" data-name="chicken chhoyela chopped chicken cooked in the tandoor with herbs, spices and onion, on a bed of salad"><div class="d-top"><h4>Chicken Chhoyela</h4><span class="lead" aria-hidden="true"></span><b>£5.95</b></div><p class="d-desc">Chopped chicken cooked in the tandoor with herbs, spices and onion, on a bed of salad</p></li><li class="dish" data-name="lamb chhoyela chopped lamb cooked in the tandoor with herbs, spices and onion, on a bed of salad"><div class="d-top"><h4>Lamb Chhoyela</h4><span class="lead" aria-hidden="true"></span><b>£6.95</b></div><p class="d-desc">Chopped lamb cooked in the tandoor with herbs, spices and onion, on a bed of salad</p></li><li class="dish" data-name="munal&#x27;s special fried squid herb-marinated squid in batter, nepalese style"><div class="d-top"><h4>Munal&#x27;s Special Fried Squid</h4><span class="lead" aria-hidden="true"></span><b>£5.95</b></div><p class="d-desc">Herb-marinated squid in batter, Nepalese style</p></li><li class="dish" data-name="chicken tikka chicken breast marinated in yogurt and medium spices, cooked in the clay oven"><div class="d-top"><h4>Chicken Tikka</h4><span class="lead" aria-hidden="true"></span><b>£5.50</b></div><p class="d-desc">Chicken breast marinated in yogurt and medium spices, cooked in the clay oven</p></li><li class="dish" data-name="lamb tikka lamb marinated in yogurt and medium spices, cooked in the clay oven"><div class="d-top"><h4>Lamb Tikka</h4><span class="lead" aria-hidden="true"></span><b>£6.95</b></div><p class="d-desc">Lamb marinated in yogurt and medium spices, cooked in the clay oven</p></li><li class="dish" data-name="breaded torpedo king prawn king prawn in crispy breadcrumbs"><div class="d-top"><h4>Breaded Torpedo King Prawn</h4><span class="lead" aria-hidden="true"></span><b>£5.95</b></div><p class="d-desc">King prawn in crispy breadcrumbs</p></li></ul>
+        </section>
+        <section class="m-sec" id="m-tandoori" aria-labelledby="h-tandoori">
+          <h3 id="h-tandoori">Tandoori Dishes</h3><p class="m-sub">Cooked in the clay oven</p>
+          <ul><li class="dish" data-name="chicken tikka chicken breast marinated in yogurt and medium spices"><div class="d-top"><h4>Chicken Tikka</h4><span class="lead" aria-hidden="true"></span><b>£8.95</b></div><p class="d-desc">Chicken breast marinated in yogurt and medium spices</p></li><li class="dish" data-name="lamb tikka lamb marinated in yogurt and medium spices"><div class="d-top"><h4>Lamb Tikka</h4><span class="lead" aria-hidden="true"></span><b>£9.95</b></div><p class="d-desc">Lamb marinated in yogurt and medium spices</p></li><li class="dish" data-name="shish kebab minced meat with spices"><div class="d-top"><h4>Shish Kebab</h4><span class="lead" aria-hidden="true"></span><b>£9.95</b></div><p class="d-desc">Minced meat with spices</p></li><li class="dish" data-name="chicken shashlick spiced chicken skewered with onion, capsicum and tomato"><div class="d-top"><h4>Chicken Shashlick</h4><span class="lead" aria-hidden="true"></span><b>£10.95</b></div><p class="d-desc">Spiced chicken skewered with onion, capsicum and tomato</p></li><li class="dish" data-name="lamb shashlick spiced lamb skewered with onion, capsicum and tomato"><div class="d-top"><h4>Lamb Shashlick</h4><span class="lead" aria-hidden="true"></span><b>£11.95</b></div><p class="d-desc">Spiced lamb skewered with onion, capsicum and tomato</p></li><li class="dish" data-name="tandoori chicken (half) spring chicken marinated in yogurt and mild spices"><div class="d-top"><h4>Tandoori Chicken (half)</h4><span class="lead" aria-hidden="true"></span><b>£8.95</b></div><p class="d-desc">Spring chicken marinated in yogurt and mild spices</p></li><li class="dish" data-name="tandoori mixed grill tandoori chicken, chicken tikka, lamb tikka, sheek kebab and king prawn"><div class="d-top"><h4>Tandoori Mixed Grill</h4><span class="lead" aria-hidden="true"></span><b>£16.95</b></div><p class="d-desc">Tandoori chicken, chicken tikka, lamb tikka, sheek kebab and king prawn</p></li><li class="dish" data-name="tandoori king prawn king prawns with a blend of spices"><div class="d-top"><h4>Tandoori King Prawn</h4><span class="lead" aria-hidden="true"></span><b>£19.95</b></div><p class="d-desc">King prawns with a blend of spices</p></li></ul>
+        </section>
+        <section class="m-sec" id="m-specials" aria-labelledby="h-specials">
+          <h3 id="h-specials">Munal&#x27;s Special Varieties</h3><p class="m-sub">House favourites</p>
+          <ul><li class="dish" data-name="everest chicken chicken breast cooked with spices and curry leaves"><div class="d-top"><h4>Everest Chicken</h4><span class="lead" aria-hidden="true"></span><b>£10.95</b></div><p class="d-desc">Chicken breast cooked with spices and curry leaves</p></li><li class="dish" data-name="garlic seared chicken chicken with garlic, green pepper, onion, cashew nuts and coriander"><div class="d-top"><h4>Garlic Seared Chicken<span class="nut" title="Contains cashew nuts" aria-label="Contains cashew nuts">N</span></h4><span class="lead" aria-hidden="true"></span><b>£10.95</b></div><p class="d-desc">Chicken with garlic, green pepper, onion, cashew nuts and coriander</p></li><li class="dish" data-name="jeera chicken chicken with cumin seeds, green pepper, onion, chilli and coriander"><div class="d-top"><h4>Jeera Chicken</h4><span class="lead" aria-hidden="true"></span><b>£10.95</b></div><p class="d-desc">Chicken with cumin seeds, green pepper, onion, chilli and coriander</p></li><li class="dish" data-name="butter chicken clay-oven chicken in a rich butter sauce"><div class="d-top"><h4>Butter Chicken<span class="nut" title="Contains cashew nuts" aria-label="Contains cashew nuts">N</span></h4><span class="lead" aria-hidden="true"></span><b>£10.95</b></div><p class="d-desc">Clay-oven chicken in a rich butter sauce</p></li><li class="dish" data-name="lamb badam pasanda lamb in a creamy sauce with cashew nuts"><div class="d-top"><h4>Lamb Badam Pasanda<span class="nut" title="Contains cashew nuts" aria-label="Contains cashew nuts">N</span></h4><span class="lead" aria-hidden="true"></span><b>£11.95</b></div><p class="d-desc">Lamb in a creamy sauce with cashew nuts</p></li><li class="dish" data-name="munal special lamb deep-fried lamb with green pepper and onion in a sweet and sour sauce"><div class="d-top"><h4>Munal Special Lamb</h4><span class="lead" aria-hidden="true"></span><b>£11.95</b></div><p class="d-desc">Deep-fried lamb with green pepper and onion in a sweet and sour sauce</p></li><li class="dish" data-name="chicken tikka masala special chicken in a thick masala sauce"><div class="d-top"><h4>Chicken Tikka Masala Special<span class="nut" title="Contains cashew nuts" aria-label="Contains cashew nuts">N</span></h4><span class="lead" aria-hidden="true"></span><b>£10.95</b></div><p class="d-desc">Chicken in a thick masala sauce</p></li><li class="dish" data-name="lamb tikka masala special lamb in a thick masala sauce"><div class="d-top"><h4>Lamb Tikka Masala Special<span class="nut" title="Contains cashew nuts" aria-label="Contains cashew nuts">N</span></h4><span class="lead" aria-hidden="true"></span><b>£11.95</b></div><p class="d-desc">Lamb in a thick masala sauce</p></li><li class="dish" data-name="chicken chilli masala with green chilli, green pepper, onion and coriander"><div class="d-top"><h4>Chicken Chilli Masala<span class="chili" title="Hot" aria-label="Hot">●</span></h4><span class="lead" aria-hidden="true"></span><b>£10.95</b></div><p class="d-desc">With green chilli, green pepper, onion and coriander</p></li><li class="dish" data-name="chicken jalfrijee chicken with green pepper and onion"><div class="d-top"><h4>Chicken Jalfrijee</h4><span class="lead" aria-hidden="true"></span><b>£10.95</b></div><p class="d-desc">Chicken with green pepper and onion</p></li><li class="dish" data-name="nepalese lamb masala lamb with garlic and ginger in a mild mushroom and pea sauce"><div class="d-top"><h4>Nepalese Lamb Masala</h4><span class="lead" aria-hidden="true"></span><b>£11.95</b></div><p class="d-desc">Lamb with garlic and ginger in a mild mushroom and pea sauce</p></li><li class="dish" data-name="chicken bhutuwa nepalese herbs and spices in a thick gravy"><div class="d-top"><h4>Chicken Bhutuwa</h4><span class="lead" aria-hidden="true"></span><b>£10.95</b></div><p class="d-desc">Nepalese herbs and spices in a thick gravy</p></li><li class="dish" data-name="lamb bhutuwa nepalese herbs and spices in a thick gravy"><div class="d-top"><h4>Lamb Bhutuwa</h4><span class="lead" aria-hidden="true"></span><b>£11.95</b></div><p class="d-desc">Nepalese herbs and spices in a thick gravy</p></li><li class="dish" data-name="duck bhutuwa nepalese herbs and spices"><div class="d-top"><h4>Duck Bhutuwa</h4><span class="lead" aria-hidden="true"></span><b>£11.95</b></div><p class="d-desc">Nepalese herbs and spices</p></li></ul>
+        </section>
+        <section class="m-sec" id="m-chicken" aria-labelledby="h-chicken">
+          <h3 id="h-chicken">Chicken Dishes</h3>
+          <ul><li class="dish" data-name="chicken curry curry sauce"><div class="d-top"><h4>Chicken Curry</h4><span class="lead" aria-hidden="true"></span><b>£8.50</b></div><p class="d-desc">Curry sauce</p></li><li class="dish" data-name="chicken madras hot curry sauce"><div class="d-top"><h4>Chicken Madras<span class="chili" title="Hot" aria-label="Hot">●</span></h4><span class="lead" aria-hidden="true"></span><b>£8.95</b></div><p class="d-desc">Hot curry sauce</p></li><li class="dish" data-name="chicken vindaloo very hot sauce with potatoes"><div class="d-top"><h4>Chicken Vindaloo<span class="chili" title="Very hot" aria-label="Very hot">●●</span></h4><span class="lead" aria-hidden="true"></span><b>£8.95</b></div><p class="d-desc">Very hot sauce with potatoes</p></li><li class="dish" data-name="chicken korma mild cream sauce with cashew nut powder, cream and sugar"><div class="d-top"><h4>Chicken Korma<span class="nut" title="Contains cashew nuts" aria-label="Contains cashew nuts">N</span></h4><span class="lead" aria-hidden="true"></span><b>£8.95</b></div><p class="d-desc">Mild cream sauce with cashew nut powder, cream and sugar</p></li><li class="dish" data-name="chicken dopeaza onion and green pepper in a thick sauce"><div class="d-top"><h4>Chicken Dopeaza</h4><span class="lead" aria-hidden="true"></span><b>£8.95</b></div><p class="d-desc">Onion and green pepper in a thick sauce</p></li><li class="dish" data-name="chicken dhansak sweet and sour with lentils"><div class="d-top"><h4>Chicken Dhansak</h4><span class="lead" aria-hidden="true"></span><b>£8.95</b></div><p class="d-desc">Sweet and sour with lentils</p></li><li class="dish" data-name="chicken saag with spinach"><div class="d-top"><h4>Chicken Saag</h4><span class="lead" aria-hidden="true"></span><b>£8.95</b></div><p class="d-desc">With spinach</p></li><li class="dish" data-name="chicken bhuna green pepper and onion in a gravy"><div class="d-top"><h4>Chicken Bhuna</h4><span class="lead" aria-hidden="true"></span><b>£8.95</b></div><p class="d-desc">Green pepper and onion in a gravy</p></li><li class="dish" data-name="chicken mushroom with sautéed mushrooms"><div class="d-top"><h4>Chicken Mushroom</h4><span class="lead" aria-hidden="true"></span><b>£8.95</b></div><p class="d-desc">With sautéed mushrooms</p></li><li class="dish" data-name="chicken rogan tomato and spices in a fresh tomato sauce"><div class="d-top"><h4>Chicken Rogan</h4><span class="lead" aria-hidden="true"></span><b>£8.95</b></div><p class="d-desc">Tomato and spices in a fresh tomato sauce</p></li><li class="dish" data-name="chicken tikka masala creamy masala sauce"><div class="d-top"><h4>Chicken Tikka Masala</h4><span class="lead" aria-hidden="true"></span><b>£9.50</b></div><p class="d-desc">Creamy masala sauce</p></li><li class="dish" data-name="chicken methi medium, with fenugreek leaves"><div class="d-top"><h4>Chicken Methi</h4><span class="lead" aria-hidden="true"></span><b>£8.95</b></div><p class="d-desc">Medium, with fenugreek leaves</p></li></ul>
+        </section>
+        <section class="m-sec" id="m-lamb" aria-labelledby="h-lamb">
+          <h3 id="h-lamb">Lamb Dishes</h3>
+          <ul><li class="dish" data-name="lamb curry curry sauce"><div class="d-top"><h4>Lamb Curry</h4><span class="lead" aria-hidden="true"></span><b>£8.95</b></div><p class="d-desc">Curry sauce</p></li><li class="dish" data-name="lamb madras hot curry sauce"><div class="d-top"><h4>Lamb Madras<span class="chili" title="Hot" aria-label="Hot">●</span></h4><span class="lead" aria-hidden="true"></span><b>£9.50</b></div><p class="d-desc">Hot curry sauce</p></li><li class="dish" data-name="lamb vindaloo very hot curry sauce"><div class="d-top"><h4>Lamb Vindaloo<span class="chili" title="Very hot" aria-label="Very hot">●●</span></h4><span class="lead" aria-hidden="true"></span><b>£9.50</b></div><p class="d-desc">Very hot curry sauce</p></li><li class="dish" data-name="lamb korma mild cream sauce with cashew nuts, cream and sugar"><div class="d-top"><h4>Lamb Korma<span class="nut" title="Contains cashew nuts" aria-label="Contains cashew nuts">N</span></h4><span class="lead" aria-hidden="true"></span><b><span class="ask">Ask us</span></b></div><p class="d-desc">Mild cream sauce with cashew nuts, cream and sugar</p></li><li class="dish" data-name="lamb dopeaza onion and green pepper in a thick sauce"><div class="d-top"><h4>Lamb Dopeaza</h4><span class="lead" aria-hidden="true"></span><b>£9.50</b></div><p class="d-desc">Onion and green pepper in a thick sauce</p></li><li class="dish" data-name="lamb dhansak sweet and sour with lentils"><div class="d-top"><h4>Lamb Dhansak</h4><span class="lead" aria-hidden="true"></span><b>£9.50</b></div><p class="d-desc">Sweet and sour with lentils</p></li><li class="dish" data-name="lamb saag with spinach"><div class="d-top"><h4>Lamb Saag</h4><span class="lead" aria-hidden="true"></span><b>£9.50</b></div><p class="d-desc">With spinach</p></li><li class="dish" data-name="lamb bhuna green pepper and onion in a gravy"><div class="d-top"><h4>Lamb Bhuna</h4><span class="lead" aria-hidden="true"></span><b>£9.50</b></div><p class="d-desc">Green pepper and onion in a gravy</p></li><li class="dish" data-name="lamb mushroom with sautéed mushrooms"><div class="d-top"><h4>Lamb Mushroom</h4><span class="lead" aria-hidden="true"></span><b>£9.50</b></div><p class="d-desc">With sautéed mushrooms</p></li><li class="dish" data-name="lamb rogan tomato and spices in a fresh tomato sauce"><div class="d-top"><h4>Lamb Rogan</h4><span class="lead" aria-hidden="true"></span><b>£9.50</b></div><p class="d-desc">Tomato and spices in a fresh tomato sauce</p></li><li class="dish" data-name="lamb tikka masala creamy masala sauce"><div class="d-top"><h4>Lamb Tikka Masala</h4><span class="lead" aria-hidden="true"></span><b>£10.95</b></div><p class="d-desc">Creamy masala sauce</p></li><li class="dish" data-name="lamb methi with fenugreek leaves"><div class="d-top"><h4>Lamb Methi</h4><span class="lead" aria-hidden="true"></span><b>£9.95</b></div><p class="d-desc">With fenugreek leaves</p></li></ul>
+        </section>
+        <section class="m-sec" id="m-seafood" aria-labelledby="h-seafood">
+          <h3 id="h-seafood">Seafood Dishes</h3>
+          <ul><li class="dish" data-name="prawn curry mild curry sauce"><div class="d-top"><h4>Prawn Curry</h4><span class="lead" aria-hidden="true"></span><b>£9.30</b></div><p class="d-desc">Mild curry sauce</p></li><li class="dish" data-name="prawn madras hot curry sauce"><div class="d-top"><h4>Prawn Madras<span class="chili" title="Hot" aria-label="Hot">●</span></h4><span class="lead" aria-hidden="true"></span><b>£9.50</b></div><p class="d-desc">Hot curry sauce</p></li><li class="dish" data-name="prawn vindaloo very hot curry sauce"><div class="d-top"><h4>Prawn Vindaloo<span class="chili" title="Very hot" aria-label="Very hot">●●</span></h4><span class="lead" aria-hidden="true"></span><b>£9.50</b></div><p class="d-desc">Very hot curry sauce</p></li><li class="dish" data-name="prawn korma mild cream sauce with cashew nut powder, cream and sugar"><div class="d-top"><h4>Prawn Korma<span class="nut" title="Contains cashew nuts" aria-label="Contains cashew nuts">N</span></h4><span class="lead" aria-hidden="true"></span><b>£9.50</b></div><p class="d-desc">Mild cream sauce with cashew nut powder, cream and sugar</p></li><li class="dish" data-name="prawn bhuna highly spiced, with green pepper and onion"><div class="d-top"><h4>Prawn Bhuna</h4><span class="lead" aria-hidden="true"></span><b>£9.50</b></div><p class="d-desc">Highly spiced, with green pepper and onion</p></li><li class="dish" data-name="prawn saag with spinach"><div class="d-top"><h4>Prawn Saag</h4><span class="lead" aria-hidden="true"></span><b>£9.50</b></div><p class="d-desc">With spinach</p></li><li class="dish" data-name="prawn patia highly spiced, in a sweet and sour sauce"><div class="d-top"><h4>Prawn Patia</h4><span class="lead" aria-hidden="true"></span><b>£9.50</b></div><p class="d-desc">Highly spiced, in a sweet and sour sauce</p></li><li class="dish" data-name="fish curry cod fillet in a special medium spicy gravy"><div class="d-top"><h4>Fish Curry</h4><span class="lead" aria-hidden="true"></span><b>£10.95</b></div><p class="d-desc">Cod fillet in a special medium spicy gravy</p></li><li class="dish" data-name="fish masala marinated cod, deep fried, in a special masala sauce"><div class="d-top"><h4>Fish Masala</h4><span class="lead" aria-hidden="true"></span><b>£11.95</b></div><p class="d-desc">Marinated cod, deep fried, in a special masala sauce</p></li><li class="dish" data-name="king prawn curry special hot gravy"><div class="d-top"><h4>King Prawn Curry<span class="chili" title="Hot" aria-label="Hot">●</span></h4><span class="lead" aria-hidden="true"></span><b>£14.95</b></div><p class="d-desc">Special hot gravy</p></li><li class="dish" data-name="king prawn korma mild cream sauce with cashew nut powder, cream and sugar"><div class="d-top"><h4>King Prawn Korma<span class="nut" title="Contains cashew nuts" aria-label="Contains cashew nuts">N</span></h4><span class="lead" aria-hidden="true"></span><b>£15.50</b></div><p class="d-desc">Mild cream sauce with cashew nut powder, cream and sugar</p></li><li class="dish" data-name="king prawn bhuna highly spiced, with green pepper and onion in a gravy"><div class="d-top"><h4>King Prawn Bhuna</h4><span class="lead" aria-hidden="true"></span><b>£15.50</b></div><p class="d-desc">Highly spiced, with green pepper and onion in a gravy</p></li><li class="dish" data-name="king prawn patia sweet and sour sauce"><div class="d-top"><h4>King Prawn Patia</h4><span class="lead" aria-hidden="true"></span><b>£15.50</b></div><p class="d-desc">Sweet and sour sauce</p></li><li class="dish" data-name="king prawn chilli masala with green pepper, onion and green chilli"><div class="d-top"><h4>King Prawn Chilli Masala<span class="chili" title="Hot" aria-label="Hot">●</span></h4><span class="lead" aria-hidden="true"></span><b>£17.95</b></div><p class="d-desc">With green pepper, onion and green chilli</p></li><li class="dish" data-name="butter king prawn masala grilled in the clay oven, in a rich butter sauce"><div class="d-top"><h4>Butter King Prawn Masala</h4><span class="lead" aria-hidden="true"></span><b>£17.95</b></div><p class="d-desc">Grilled in the clay oven, in a rich butter sauce</p></li></ul>
+        </section>
+        <section class="m-sec" id="m-karahi" aria-labelledby="h-karahi">
+          <h3 id="h-karahi">Karahi Dishes</h3><p class="m-sub">Cooked on a fresh onion base</p>
+          <ul><li class="dish" data-name="vegetable karahi mixed vegetables on a fresh onion base"><div class="d-top"><h4>Vegetable Karahi</h4><span class="lead" aria-hidden="true"></span><b>£7.95</b></div><p class="d-desc">Mixed vegetables on a fresh onion base</p></li><li class="dish" data-name="chicken karahi chicken breast with spices on a fresh onion base"><div class="d-top"><h4>Chicken Karahi</h4><span class="lead" aria-hidden="true"></span><b>£9.95</b></div><p class="d-desc">Chicken breast with spices on a fresh onion base</p></li><li class="dish" data-name="lamb karahi lamb with green pepper and onion"><div class="d-top"><h4>Lamb Karahi</h4><span class="lead" aria-hidden="true"></span><b>£10.95</b></div><p class="d-desc">Lamb with green pepper and onion</p></li><li class="dish" data-name="prawn karahi prawns with green pepper and onion"><div class="d-top"><h4>Prawn Karahi</h4><span class="lead" aria-hidden="true"></span><b>£10.95</b></div><p class="d-desc">Prawns with green pepper and onion</p></li><li class="dish" data-name="king prawn karahi chopped king prawns with herbs, spices and coriander"><div class="d-top"><h4>King Prawn Karahi</h4><span class="lead" aria-hidden="true"></span><b>£16.50</b></div><p class="d-desc">Chopped king prawns with herbs, spices and coriander</p></li></ul>
+        </section>
+        <section class="m-sec" id="m-vegetable" aria-labelledby="h-vegetable">
+          <h3 id="h-vegetable">Vegetable Curries</h3>
+          <ul><li class="dish" data-name="mixed vegetable curry curry sauce"><div class="d-top"><h4>Mixed Vegetable Curry</h4><span class="lead" aria-hidden="true"></span><b>£5.95</b></div><p class="d-desc">Curry sauce</p></li><li class="dish" data-name="mixed vegetable madras hot curry sauce"><div class="d-top"><h4>Mixed Vegetable Madras<span class="chili" title="Hot" aria-label="Hot">●</span></h4><span class="lead" aria-hidden="true"></span><b>£6.50</b></div><p class="d-desc">Hot curry sauce</p></li><li class="dish" data-name="mixed vegetable vindaloo very hot curry sauce"><div class="d-top"><h4>Mixed Vegetable Vindaloo<span class="chili" title="Very hot" aria-label="Very hot">●●</span></h4><span class="lead" aria-hidden="true"></span><b>£6.50</b></div><p class="d-desc">Very hot curry sauce</p></li><li class="dish" data-name="mixed vegetable korma mild cream sauce with cashew nut powder, cream and sugar"><div class="d-top"><h4>Mixed Vegetable Korma<span class="nut" title="Contains cashew nuts" aria-label="Contains cashew nuts">N</span></h4><span class="lead" aria-hidden="true"></span><b>£6.95</b></div><p class="d-desc">Mild cream sauce with cashew nut powder, cream and sugar</p></li><li class="dish" data-name="tarka dal lentils"><div class="d-top"><h4>Tarka Dal</h4><span class="lead" aria-hidden="true"></span><b>£6.50</b></div><p class="d-desc">Lentils</p></li><li class="dish" data-name="saag paneer homemade cottage cheese with spinach"><div class="d-top"><h4>Saag Paneer</h4><span class="lead" aria-hidden="true"></span><b>£6.50</b></div><p class="d-desc">Homemade cottage cheese with spinach</p></li><li class="dish" data-name="mutter paneer homemade cottage cheese with peas"><div class="d-top"><h4>Mutter Paneer</h4><span class="lead" aria-hidden="true"></span><b>£6.95</b></div><p class="d-desc">Homemade cottage cheese with peas</p></li><li class="dish" data-name="vegetable chilli masala with pepper, onion and green chilli"><div class="d-top"><h4>Vegetable Chilli Masala<span class="chili" title="Hot" aria-label="Hot">●</span></h4><span class="lead" aria-hidden="true"></span><b>£7.95</b></div><p class="d-desc">With pepper, onion and green chilli</p></li><li class="dish" data-name="vegetable masala mixed vegetables in a masala sauce"><div class="d-top"><h4>Vegetable Masala</h4><span class="lead" aria-hidden="true"></span><b>£7.95</b></div><p class="d-desc">Mixed vegetables in a masala sauce</p></li><li class="dish" data-name="paneer masala cottage cheese in a masala sauce"><div class="d-top"><h4>Paneer Masala</h4><span class="lead" aria-hidden="true"></span><b>£7.95</b></div><p class="d-desc">Cottage cheese in a masala sauce</p></li></ul>
+        </section>
+        <section class="m-sec" id="m-sides" aria-labelledby="h-sides">
+          <h3 id="h-sides">Dry Vegetable Side Dishes</h3>
+          <ul><li class="dish" data-name="aloo gobi potato and cauliflower"><div class="d-top"><h4>Aloo Gobi</h4><span class="lead" aria-hidden="true"></span><b>£6.50</b></div><p class="d-desc">Potato and cauliflower</p></li><li class="dish" data-name="bhindi lady&#x27;s fingers (okra)"><div class="d-top"><h4>Bhindi</h4><span class="lead" aria-hidden="true"></span><b>£7.95</b></div><p class="d-desc">Lady&#x27;s fingers (okra)</p></li><li class="dish" data-name="brinjal aubergine"><div class="d-top"><h4>Brinjal</h4><span class="lead" aria-hidden="true"></span><b>£7.95</b></div><p class="d-desc">Aubergine</p></li><li class="dish" data-name="bhutuwa aloo potatoes with nepalese seasoning"><div class="d-top"><h4>Bhutuwa Aloo</h4><span class="lead" aria-hidden="true"></span><b>£6.50</b></div><p class="d-desc">Potatoes with Nepalese seasoning</p></li><li class="dish" data-name="cauliflower spiced cauliflower"><div class="d-top"><h4>Cauliflower</h4><span class="lead" aria-hidden="true"></span><b>£6.50</b></div><p class="d-desc">Spiced cauliflower</p></li><li class="dish" data-name="chana chickpeas with nepalese seasoning"><div class="d-top"><h4>Chana</h4><span class="lead" aria-hidden="true"></span><b>£6.50</b></div><p class="d-desc">Chickpeas with Nepalese seasoning</p></li><li class="dish" data-name="mixed vegetable seasoned mixed vegetables"><div class="d-top"><h4>Mixed Vegetable</h4><span class="lead" aria-hidden="true"></span><b>£6.50</b></div><p class="d-desc">Seasoned mixed vegetables</p></li><li class="dish" data-name="mushroom sliced mushrooms"><div class="d-top"><h4>Mushroom</h4><span class="lead" aria-hidden="true"></span><b>£6.50</b></div><p class="d-desc">Sliced mushrooms</p></li><li class="dish" data-name="saag bhajee spinach"><div class="d-top"><h4>Saag Bhajee</h4><span class="lead" aria-hidden="true"></span><b>£6.50</b></div><p class="d-desc">Spinach</p></li><li class="dish" data-name="saag aloo potato and spinach"><div class="d-top"><h4>Saag Aloo</h4><span class="lead" aria-hidden="true"></span><b>£6.50</b></div><p class="d-desc">Potato and spinach</p></li></ul>
+        </section>
+        <section class="m-sec" id="m-biryani" aria-labelledby="h-biryani">
+          <h3 id="h-biryani">Biryanis</h3><p class="m-sub">All served with a curry sauce</p>
+          <ul><li class="dish" data-name="vegetable biryani mixed vegetables with rice, a large dish"><div class="d-top"><h4>Vegetable Biryani</h4><span class="lead" aria-hidden="true"></span><b>£9.95</b></div><p class="d-desc">Mixed vegetables with rice, a large dish</p></li><li class="dish" data-name="chicken biryani chicken breast with rice"><div class="d-top"><h4>Chicken Biryani</h4><span class="lead" aria-hidden="true"></span><b>£10.50</b></div><p class="d-desc">Chicken breast with rice</p></li><li class="dish" data-name="lamb biryani tender lamb with rice"><div class="d-top"><h4>Lamb Biryani</h4><span class="lead" aria-hidden="true"></span><b>£11.95</b></div><p class="d-desc">Tender lamb with rice</p></li><li class="dish" data-name="prawn biryani prawns with rice"><div class="d-top"><h4>Prawn Biryani</h4><span class="lead" aria-hidden="true"></span><b>£11.50</b></div><p class="d-desc">Prawns with rice</p></li><li class="dish" data-name="chicken tikka biryani chopped chicken tikka with rice"><div class="d-top"><h4>Chicken Tikka Biryani</h4><span class="lead" aria-hidden="true"></span><b>£11.50</b></div><p class="d-desc">Chopped chicken tikka with rice</p></li><li class="dish" data-name="lamb tikka biryani chopped lamb tikka with rice"><div class="d-top"><h4>Lamb Tikka Biryani</h4><span class="lead" aria-hidden="true"></span><b>£12.50</b></div><p class="d-desc">Chopped lamb tikka with rice</p></li><li class="dish" data-name="king prawn biryani king prawns with rice"><div class="d-top"><h4>King Prawn Biryani</h4><span class="lead" aria-hidden="true"></span><b>£15.50</b></div><p class="d-desc">King prawns with rice</p></li></ul>
+        </section>
+        <section class="m-sec" id="m-rice" aria-labelledby="h-rice">
+          <h3 id="h-rice">Rice &amp; Sundries</h3>
+          <ul><li class="dish" data-name="boiled rice steamed basmati"><div class="d-top"><h4>Boiled Rice</h4><span class="lead" aria-hidden="true"></span><b>£3.25</b></div><p class="d-desc">Steamed basmati</p></li><li class="dish" data-name="pilao rice seasoned basmati"><div class="d-top"><h4>Pilao Rice</h4><span class="lead" aria-hidden="true"></span><b>£3.50</b></div><p class="d-desc">Seasoned basmati</p></li><li class="dish" data-name="egg fried rice basmati with egg and green peas"><div class="d-top"><h4>Egg Fried Rice</h4><span class="lead" aria-hidden="true"></span><b>£5.50</b></div><p class="d-desc">Basmati with egg and green peas</p></li><li class="dish" data-name="mushroom fried rice basmati with mushrooms"><div class="d-top"><h4>Mushroom Fried Rice</h4><span class="lead" aria-hidden="true"></span><b>£5.50</b></div><p class="d-desc">Basmati with mushrooms</p></li><li class="dish" data-name="munal special fried rice basmati with chicken, lamb, prawns, peas and light spices"><div class="d-top"><h4>Munal Special Fried Rice</h4><span class="lead" aria-hidden="true"></span><b>£7.95</b></div><p class="d-desc">Basmati with chicken, lamb, prawns, peas and light spices</p></li><li class="dish" data-name="raita yogurt with cucumber and cumin"><div class="d-top"><h4>Raita</h4><span class="lead" aria-hidden="true"></span><b>£1.95</b></div><p class="d-desc">Yogurt with cucumber and cumin</p></li></ul>
+        </section>
+        <section class="m-sec" id="m-breads" aria-labelledby="h-breads">
+          <h3 id="h-breads">Freshly Baked Breads</h3>
+          <ul><li class="dish" data-name="tandoori roti plain unleavened bread"><div class="d-top"><h4>Tandoori Roti</h4><span class="lead" aria-hidden="true"></span><b>£1.95</b></div><p class="d-desc">Plain unleavened bread</p></li><li class="dish" data-name="naan plain leavened bread"><div class="d-top"><h4>Naan</h4><span class="lead" aria-hidden="true"></span><b>£2.95</b></div><p class="d-desc">Plain leavened bread</p></li><li class="dish" data-name="garlic naan leavened bread with garlic"><div class="d-top"><h4>Garlic Naan</h4><span class="lead" aria-hidden="true"></span><b>£4.50</b></div><p class="d-desc">Leavened bread with garlic</p></li><li class="dish" data-name="keema naan stuffed with minced lamb"><div class="d-top"><h4>Keema Naan</h4><span class="lead" aria-hidden="true"></span><b>£4.95</b></div><p class="d-desc">Stuffed with minced lamb</p></li><li class="dish" data-name="peshawari naan stuffed with raisins, coconut and cashew nuts"><div class="d-top"><h4>Peshawari Naan<span class="nut" title="Contains cashew nuts" aria-label="Contains cashew nuts">N</span></h4><span class="lead" aria-hidden="true"></span><b>£4.95</b></div><p class="d-desc">Stuffed with raisins, coconut and cashew nuts</p></li><li class="dish" data-name="paratha unleavened bread with butter"><div class="d-top"><h4>Paratha</h4><span class="lead" aria-hidden="true"></span><b>£4.50</b></div><p class="d-desc">Unleavened bread with butter</p></li></ul>
+        </section>
+        <section class="m-sec" id="m-sauces" aria-labelledby="h-sauces">
+          <h3 id="h-sauces">Sauces &amp; Pickles</h3>
+          <ul><li class="dish" data-name="mint sauce "><div class="d-top"><h4>Mint Sauce</h4><span class="lead" aria-hidden="true"></span><b>£0.80</b></div></li><li class="dish" data-name="mango chutney "><div class="d-top"><h4>Mango Chutney</h4><span class="lead" aria-hidden="true"></span><b>£0.80</b></div></li><li class="dish" data-name="mixed pickles "><div class="d-top"><h4>Mixed Pickles</h4><span class="lead" aria-hidden="true"></span><b>£0.80</b></div></li><li class="dish" data-name="chopped onions "><div class="d-top"><h4>Chopped Onions</h4><span class="lead" aria-hidden="true"></span><b>£0.80</b></div></li></ul>
+        </section>
+        </div>
+        <p class="m-empty" id="m-empty" hidden>No dishes match your search. Try another word, or call us on 020 8876 3083.</p>
+        <div class="m-foot">
+          <p><b>Allergens:</b> some of our food contains dairy, eggs, nuts, vegetable oil, mustard oil, onion, ginger, garlic, peanuts, celery, sesame, soya, gluten and herbs and spices. Please ask a member of staff about ingredients when ordering.</p>
+          <a class="btn btn-ghost" href="https://www.munaltandoori.co.uk/wp-content/uploads/2025/10/Munal-Menu-all-2025.pdf" target="_blank" rel="noopener">Download the menu (PDF)</a>
         </div>
       </div>
     </section>
 
-    <section class="menu-sec container" id="menu">
-      <div class="sec-head reveal">
-        <p class="eyebrow">From today's specials</p>
-        <h2>A taste of <em>the menu.</em></h2>
+    <section class="grill">
+      <img src="img/mixed-grill.jpg" srcset="img/mixed-grill-640.jpg 640w, img/mixed-grill.jpg 1280w" sizes="100vw" width="1280" height="960" alt="A sizzling tandoori mixed grill with chicken, lamb tikka, sheek kebab and king prawn" loading="lazy">
+      <div class="grill-card reveal">
+        <p class="script">From the clay oven</p>
+        <h2>Tandoori Mixed Grill</h2>
+        <p>Tandoori chicken, chicken tikka, lamb tikka, sheek kebab and king prawn.</p>
+        <b>£16.95</b>
       </div>
-      <div class="dishes">
-        <article class="dish reveal"><h3>MO:MO</h3><p>Nepalese steamed dumplings</p><b>£6.95</b></article>
-        <article class="dish reveal"><h3>Aloo Gobi</h3><p>Potato and cauliflower, gently spiced</p><b>£6.50</b></article>
-        <article class="dish reveal"><h3>Onion Bhajee</h3><p>Crispy onion fritters</p><b>£4.80</b></article>
-        <article class="dish reveal"><h3>Squid</h3><p>A favourite from the specials board</p><b>£5.95</b></article>
-        <article class="dish reveal"><h3>Egg Fried Rice</h3><p>The perfect partner for any curry</p><b>£5.50</b></article>
-      </div>
-      <p class="menu-note reveal">Ask for the full menu when you book, or call us for today's specials.</p>
-      <ul class="perks reveal">
-        <li>Fully licensed</li><li>Air conditioned</li><li>Takeaway</li><li>Kerbside pickup</li><li>No-contact delivery</li><li>Wheelchair accessible</li>
-      </ul>
     </section>
 
-    <section class="events">
-      <div class="container events-inner reveal">
-        <div>
-          <p class="eyebrow light">Celebrations</p>
-          <h2>Birthdays, family dinners, <em>office parties.</em></h2>
-          <p>Tell us the date and how many guests, and we'll look after the rest.</p>
+    <section class="reviews">
+      <div class="wrap">
+        <div class="sec-head reveal"><p class="script">Kind words</p><h2>What our guests say</h2></div>
+        <div class="rv-grid">
+          <figure class="rv reveal"><blockquote>“An excellent restaurant with excellent services. I surely will come back to have more from your menu.”</blockquote><figcaption>Ethan Kalazois</figcaption></figure>
+          <figure class="rv reveal"><blockquote>“Good curry, very busy as a result so book for busier weekday evenings. Can be slow if busy but worth the wait and the beers cold.”</blockquote><figcaption>Philip Barden</figcaption></figure>
         </div>
-        <form class="party" id="party" novalidate>
-          <label>Date<input type="date" id="p-date" required></label>
-          <label>Guests<input type="number" id="p-guests" min="2" max="80" value="8" required></label>
-          <label class="wide">Your name<input type="text" id="p-name" autocomplete="name" required></label>
-          <button class="btn" type="submit">Send by email</button>
-          <p class="form-msg" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="events" id="events">
+      <div class="wrap ev-in">
+        <div class="ev-copy reveal">
+          <p class="script">Book an event</p>
+          <h2>Planning a personal or business event?</h2>
+          <p>Host your event with the best restaurant in town. From a table for two to a full party, tell us what you have in mind and we will get back to you.</p>
+          <ul class="ev-types">
+            <li>Corporate Party</li><li>School Function</li><li>Engagement</li><li>Baby Shower</li><li>Birthday Party</li><li>Social Gathering</li><li>Wedding</li>
+          </ul>
+          <p class="ev-call">Prefer to talk? Call <a href="tel:+442088763083">020 8876 3083</a> or <a href="tel:+442088789170">020 8878 9170</a>.</p>
+        </div>
+        <form class="ev-form reveal" id="ev-form" novalidate>
+          <h3>Table &amp; event request</h3>
+          <label>Event type
+            <select name="type" required>
+              <option value="">-- Event Type --</option>
+              <option>Table booking</option>
+              <option>Corporate Party</option><option>School Function</option><option>Engagement</option><option>Baby Shower</option><option>Birthday Party</option><option>Social Gathering</option><option>Wedding</option><option>Other</option>
+            </select>
+          </label>
+          <div class="f-row">
+            <label>Date<input type="date" name="date" required></label>
+            <label>Guests<input type="number" name="guests" min="1" max="200" inputmode="numeric" required></label>
+          </div>
+          <label>Your name<input type="text" name="name" autocomplete="name" required></label>
+          <div class="f-row">
+            <label>Phone<input type="tel" name="phone" autocomplete="tel" required></label>
+            <label>Email<input type="email" name="email" autocomplete="email"></label>
+          </div>
+          <label>Anything else?<textarea name="notes" rows="3" placeholder="Time, dietary needs, occasion…"></textarea></label>
+          <button class="btn" type="submit">Send request</button>
+          <p class="f-note" id="f-note" role="status">This opens your email app with the details ready to send to info@munaltandoori.co.uk.</p>
         </form>
       </div>
     </section>
 
-    <section class="visit" id="visit">
-      <div class="container visit-grid">
-        <div class="reveal">
-          <p class="eyebrow light">Find us</p>
-          <h2>393 Upper Richmond Road, <em>Putney.</em></h2>
-          <p class="visit-sub">London SW15 5QL. Open in the evenings from 5pm.</p>
-          <ul class="contact">
-            <li><span>Phone</span><a href="tel:+442088763083">020 8876 3083</a></li>
-            <li><span>Phone</span><a href="tel:+442088789170">020 8878 9170</a></li>
-            <li><span>Email</span><a href="mailto:info@munaltandoori.co.uk">info@munaltandoori.co.uk</a></li>
-            <li><span>Directions</span><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Munal+Tandoori+393+Upper+Richmond+Rd+London+SW15+5QL" target="_blank" rel="noopener">Open in Maps</a></li>
-          </ul>
+    <section class="xmas">
+      <div class="wrap xmas-in reveal">
+        <div>
+          <p class="script">Holiday opening hours</p>
+          <h2>Christmas &amp; New Year</h2>
         </div>
-        <div class="visit-media reveal">
-          <figure class="storefront"><img src="img/storefront.jpg" alt="The Munal Tandoori shopfront on Upper Richmond Road at night" loading="lazy" width="720" height="468"><figcaption>Look for the cream sign</figcaption></figure>
-          <div class="map"><iframe title="Map: 393 Upper Richmond Rd, London SW15 5QL" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Munal+Tandoori,+393+Upper+Richmond+Rd,+London+SW15+5QL&amp;output=embed"></iframe></div>
+        <dl class="x-list">
+          <div><dt>24 December</dt><dd>17:00 – 22:00</dd></div>
+          <div><dt>25 December</dt><dd class="closed">Closed</dd></div>
+          <div><dt>26 December</dt><dd class="closed">Closed</dd></div>
+          <div><dt>27 December</dt><dd>12:00 – 14:00 · 17:00 – 23:30</dd></div>
+          <div><dt>1 January</dt><dd>17:00 – 22:00</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="vacancies" id="vacancies">
+      <div class="wrap">
+        <div class="sec-head reveal"><p class="script">Join the team</p><h2>Available vacancies</h2></div>
+        <div class="vc-grid">
+          <article class="vc reveal"><span class="vc-n">2 positions</span><h3>Kitchen Helper</h3><p>Full time</p></article>
+          <article class="vc reveal"><span class="vc-n">1 position</span><h3>Delivery Driver</h3><p>Full time · own bike required</p></article>
+          <article class="vc vc-how reveal">
+            <h3>How to apply</h3>
+            <p>Come and see us in person, or send your CV to <a href="mailto:info@munaltandoori.co.uk?subject=Job%20application">info@munaltandoori.co.uk</a>, for the attention of the Manager.</p>
+            <p>Mobile: <a href="tel:+447846407673">07846 407673</a></p>
+          </article>
         </div>
       </div>
     </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap ct-in">
+        <div class="ct-copy reveal">
+          <img src="img/logo-light.png" alt="" width="800" height="189" class="ct-logo">
+          <h2 class="sr">Contact us</h2>
+          <dl class="ct-list">
+            <div><dt>Address</dt><dd>393 Upper Richmond Road<br>Putney, London SW15 5QL</dd></div>
+            <div><dt>Telephone</dt><dd><a href="tel:+442088763083">020 8876 3083</a><br><a href="tel:+442088789170">020 8878 9170</a></dd></div>
+            <div><dt>Email</dt><dd><a href="mailto:info@munaltandoori.co.uk">info@munaltandoori.co.uk</a></dd></div>
+            <div><dt>Opening</dt><dd>Evenings from 5pm<br><span class="muted">Call us for today's hours</span></dd></div>
+          </dl>
+          <div class="ct-cta">
+            <a class="btn btn-light" href="https://webshop.acepos.uk/en/id/EXyQvb4J" target="_blank" rel="noopener">Order Online</a>
+            <a class="btn btn-ghost-light" href="https://www.google.com/maps/dir/?api=1&amp;destination=Munal+Tandoori+393+Upper+Richmond+Road+London+SW15+5QL" target="_blank" rel="noopener">Directions</a>
+          </div>
+          <p class="social">Join the conversation:
+            <a href="https://www.facebook.com/Munal-Nepalese-Restaurant-Official-255343884575109/" target="_blank" rel="noopener">Facebook</a>
+            <a href="https://twitter.com/Munalrestaurant" target="_blank" rel="noopener">X (Twitter)</a>
+          </p>
+        </div>
+        <div class="ct-media reveal">
+          <img src="img/storefront.jpg" width="720" height="468" alt="The Munal Tandoori shopfront on Upper Richmond Road at night" loading="lazy" class="ct-store">
+          <div class="map"><iframe title="Map: Munal Tandoori, 393 Upper Richmond Road" src="https://www.google.com/maps?q=Munal+Tandoori,+393+Upper+Richmond+Road,+London+SW15+5QL&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+        </div>
+      </div>
+    </section>
+  <a class="call-fab" href="tel:+442088763083" aria-label="Call Munal Tandoori on 020 8876 3083">Call</a>
   </main>
+
   <script src="script.js"></script>
 </body>
 </html>
