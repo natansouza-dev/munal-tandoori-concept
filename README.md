@@ -10,4 +10,4 @@ Made by Natan Souza as a proposal. Not the official website of the business.
 
 To confirm with the owners: Lamb Korma has no price in the PDF; the Lamb Tikka / King Prawn Biryani prices (£12.50 / £15.50) were unclear; regular opening hours are not published (Google shows evenings from 5pm).
 
-Photos `img/curry-table.jpg` and `img/mixed-grill.jpg` are AI-generated illustrations for this concept only and must be replaced with the restaurant's own photos before going live. The shopfront photo is from Google Maps.
+Photos `img/curry-table.jpg` and `img/mixed-grill.jpg` are AI-generated illustrations for this concept only and must be replaced with the restaurant's own photos before going live.
