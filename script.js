@@ -41,7 +41,13 @@
       const on = t.getAttribute("aria-controls") === id;
       t.setAttribute("aria-selected", String(on));
       t.tabIndex = on ? 0 : -1;
-      if (on) { t.scrollIntoView({ block: "nearest", inline: "center", behavior: "smooth" }); if (focusTab) t.focus(); }
+      if (on) {
+        // Centre the active chip inside its own strip only; never scroll the page.
+        const strip = t.parentElement;
+        const x = t.getBoundingClientRect().left - strip.getBoundingClientRect().left + strip.scrollLeft;
+        strip.scrollTo({ left: x - (strip.clientWidth - t.offsetWidth) / 2, behavior: "smooth" });
+        if (focusTab) t.focus({ preventScroll: true });
+      }
     });
     sections.forEach((s) => { s.hidden = s.id !== id; s.querySelectorAll(".dish").forEach((d) => d.classList.remove("hide")); });
     empty.hidden = true;
